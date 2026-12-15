@@ -1,5 +1,5 @@
-** #Data Warehouse and Analytics Project**
-** #Project Overview**
+#Data Warehouse and Analytics Project
+#Project Overview
 
 Build a comprehensive Data Warehouse and Analytics solution using SQL Server to consolidate sales data and generate actionable business insights. The project demonstrates industry best practices in data engineering and analytics.
 # Project Requirments
